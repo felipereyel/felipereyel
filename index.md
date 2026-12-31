@@ -1,11 +1,12 @@
-### Here is the index of my projects.
+# Project Index
 
+An index of my public projects, experiments, templates, and notes.
 
 ## [Reyel Cloud](reyel-cloud.md)
 
 ## [Games](games.md)
 
-## [Arduino](arduino.md)
+## [Arduino / ESP32](arduino.md)
 
 ## [Challenges](challenges.md)
 
@@ -15,26 +16,26 @@
 
 ## [Toolkit](toolkit.md)
 
-## [Scrappers](scrappers.md)
+## [Scrapers](scrappers.md)
 
 ## [Chatbots](chatbots.md)
 
 ## [CLIs](clis.md)
 
-## [K8s](k8s.md)
+## [Scripts](scripts.md)
+
+## [Kubernetes](k8s.md)
 
 ## [Python](python.md)
 
 ## [Forks](forks.md)
 
-## [Authn/Authz](auth.md)
+## [Auth / OIDC](auth.md)
 
 ## Others
 
 ### [IME](ime.md)
-
-### [ML Stuff](ai.md)
-
-### [Learning](learning.md) 
-
-### [Github Actions](github-actions.md)
+### [AI / ML](ai.md)
+### [Learning](learning.md)
+### [GitHub Actions](github-actions.md)
+### [WIP](wip.md)

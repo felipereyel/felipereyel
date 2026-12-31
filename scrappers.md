@@ -1,10 +1,6 @@
-# Scrappers
+# Scrapers
 
+Scripts and tools for scraping data.
 
-## My List Scrapper
-Fetches multiple streaming services too watch lists
-- my-list-scrapper: https://github.com/felipereyel/streaming-services-my-list-scrapper
-
-## linkedin-scrapper
-Scrappe linkedin based on CSV
-- linkedin-scrapper: https://github.com/felipereyel/linkedin-scraper
+- [streaming-services-my-list-scrapper](https://gitlab.com/reyel.dev/streaming-services-my-list-scrapper): Fetch watchlists from multiple streaming services
+- [linkedin-scraper](https://gitlab.com/reyel.dev/linkedin-scraper): Scrape LinkedIn profiles from an input CSV

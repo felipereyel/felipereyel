@@ -1,5 +1,5 @@
-# OpenAPI / ML Stuff
-Some projects using OpenAI API and ML models
+# AI / ML
 
-## Ask IMDb Anything
-- ask-imdb-anything: https://github.com/felipereyel/ask-imdb-anything
+Projects using the OpenAI API and machine learning models.
+
+- [ask-imdb-anything](https://gitlab.com/reyel.dev/ask-imdb-anything): Answer questions about movies using OpenAI LLMs and IMDb open data

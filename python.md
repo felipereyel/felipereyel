@@ -1,17 +1,7 @@
 # Python
-Some python projects I played with
 
-## Gunicorn + flask custom app 
-- gunicorn-test: https://github.com/felipereyel/gunicorn-test
+Python projects and experiments.
 
-
-## Dynamic forms with flask
-- hmtlindo: https://github.com/felipereyel/htmlindo
-
-
-## RabbitMQ producer and consumers
-- rabbitTest: https://github.com/felipereyel/rabbitTest
-
-
-## Template
-- PYTH stack (Python + Tailwind + Htmx): https://github.com/felipereyel/pyth-stack
+- [gunicorn-test](https://gitlab.com/reyel.dev/gunicorn-test): Custom Flask app with Gunicorn
+- [htmlindo](https://gitlab.com/reyel.dev/htmlindo): Dynamic forms with Flask
+- [rabbitTest](https://gitlab.com/reyel.dev/rabbitTest): RabbitMQ producer and consumers

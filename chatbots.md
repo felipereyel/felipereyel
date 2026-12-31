@@ -1,12 +1,12 @@
 # Chatbots
-some projects to interact with users in popular chat applications with BOTs
+
+Bots for interacting with users in popular chat applications.
 
 ## Discord
-- rh-bot: https://github.com/felipereyel/RH-Bot
+- [RH-Bot](https://gitlab.com/reyel.dev/RH-Bot): Fun Discord bot for moving users around
 
-## Rocketchat
-- pinkbit: https://github.com/felipereyel/heypink-bot-test
+## Rocket.Chat
+- [pinkbit](https://gitlab.com/reyel.dev/heypink-bot-test): Rocket.Chat bot
 
-## chatrooms
-Messaging application with integrated chatbot using message brokers
-- chatrooms: https://github.com/felipereyel/chatrooms
+## Chatrooms
+- [chatrooms](https://gitlab.com/reyel.dev/chatrooms): Messaging app with an integrated chatbot using message brokers

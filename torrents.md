@@ -1,30 +1,14 @@
 # Torrents
 
-## thor
-Torrent server
-- thor: https://github.com/felipereyel/thor
+Torrent clients, servers, and experiments.
 
-
-## peerflix with hashinfo only
-- hashflix: https://gist.github.com/felipereyel/f56a72ee518c8445f4d9d0e42033e993
-
+- [thor](https://gitlab.com/reyel.cloud/thor): Torrent server
+- [hashflix](https://gist.github.com/felipereyel/f56a72ee518c8445f4d9d0e42033e993): Fish wrapper for Peerflix that works with hashes only
 
 ## Real A.L.F.R.E.D.
-A.L.F.R.E.D. was a project I created to keep track of my weekly tv shows and where to watch them.  
-At some point it had cronjobs to scrape the provider, a server-side rendered frontend platform hosted on heroku, noSQL database and integration with google assitant for new episodes prompting.
+A project to keep track of my weekly TV shows and where to watch them. At its peak it had cron jobs to scrape providers, a server-rendered frontend hosted on Heroku, a NoSQL database, and Google Assistant integration for prompting new episodes.
 
-### alfred-assitant
-Integration with Google Assistant
-- alfred-assistant: https://github.com/felipereyel/real-alfred-assistant
-
-### alfred-platform
-Currently just cloud functions that scrape the provider. But in the history there is a full server-side rendered platform
-- alfred-platform: https://github.com/felipereyel/real-alfred-platform
-
-### torrent-query
-Backend engine for searching in torrent indexers returning the first result
-- torrent-query: https://github.com/felipereyel/torrent-search
-
-### chromium-alfred
-An implementation of alfred for as an extension, editing the source page to add download links
-- chromium-alfred: https://github.com/felipereyel/chromium-alfred
+- [alfred-assistant](https://gitlab.com/reyel.dev/alfred/real-alfred-assistant): Google Assistant integration
+- [alfred-platform](https://gitlab.com/reyel.dev/alfred/real-alfred-platform): Cloud functions that scrape providers; earlier history includes the full server-rendered platform
+- [torrent-query](https://gitlab.com/reyel.dev/alfred/torrent-search): Backend engine for searching torrent indexers and returning the first result
+- [chromium-alfred](https://gitlab.com/reyel.dev/alfred/chromium-alfred): Browser extension that injects download links into the source page

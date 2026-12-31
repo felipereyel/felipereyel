@@ -1,9 +1,6 @@
 # Challenges
 
-## chatrooms
-Messaging application with integrated chatbot using message brokers
-- chatrooms: https://github.com/felipereyel/chatrooms
+Coding and build challenges.
 
-## linkedin-scrapper
-Scrappe linkedin based on CSV
-- linkedin-scrapper: https://github.com/felipereyel/linkedin-scraper
+- [chatrooms](https://gitlab.com/reyel.dev/chatrooms): Messaging app with an integrated chatbot using message brokers
+- [linkedin-scraper](https://gitlab.com/reyel.dev/linkedin-scraper): Scrape LinkedIn profiles from an input CSV
